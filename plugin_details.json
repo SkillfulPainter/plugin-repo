@@ -3141,14 +3141,14 @@
     "id": "Shiroha135.GPT-SoVITS-v2-TTS-Plugin",
     "manifest": {
       "manifest_version": 2,
-      "version": "3.2.0",
+      "version": "3.3.0",
       "name": "GPT-SoVITS V2 TTS",
       "description": "基于本地 GPT-SoVITS V2 API 的文本转语音插件，支持 /vits 命令和关键词语音触发。",
       "author": {
         "name": "HatsuYukiAya初雪绫",
         "url": "https://github.com/Shiroha135"
       },
-      "license": "MIT",
+      "license": "AGPL-3.0",
       "urls": {
         "repository": "https://github.com/Shiroha135/GPT-SoVITS-v2-TTS-Plugin",
         "homepage": "https://github.com/Shiroha135/GPT-SoVITS-v2-TTS-Plugin",
@@ -3168,11 +3168,6 @@
           "type": "python_package",
           "name": "aiohttp",
           "version_spec": ">=3.12.0"
-        },
-        {
-          "type": "python_package",
-          "name": "aiofiles",
-          "version_spec": ">=23.0.0"
         }
       ],
       "capabilities": [
